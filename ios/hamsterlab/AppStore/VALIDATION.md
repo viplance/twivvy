@@ -244,3 +244,34 @@ AASA file needs publication before HTTPS invitations can launch HamsterLab.
   21 October 2026 at 12:40:49 UTC. Apple confirmed the package is processing.
   Upload record: `upload-1.0.2-6.json`. Source commit: `418a750`.
   The build was not submitted for App Review.
+
+## Guideline 2.3.3 metadata correction — 23 November 2026
+
+- Removed the standalone illustrated artwork placements from Product Page Header
+  and Search Results. The source assets remain in the library, unplaced.
+- Removed welcome/menu screenshots from the iPhone, iPhone Duo and iPad sets.
+  Each set retains a verified direct gameplay capture with COMPLETE delivery state.
+  Current screenshot inventory: `screenshots.json`.
+- Corrected the store description from eleven to sixteen interface languages.
+- Retained the App Store version 1.0 and its existing selected build 6. Restored
+  local project version 1.0.2 (6) at the user's request. No review submission.
+- Before that request arrived, version 1.0.3 (7) had already been signed, exported
+  and uploaded successfully via altool (delivery UUID
+  `9d0418f7-9150-47db-9212-631eea57d9c3`). That upload is unused and was not
+  attached to the listing. The first Xcode upload attempt failed during re-signing;
+  uploading the previously exported signed IPA succeeded.
+- Existing gameplay portrait/landscape layout UI check passed on iPhone 16 Pro Max
+  / iOS 18.6: one test, zero failures. Local result:
+  `build/DerivedData/Logs/Test/Test-HamsterLab-2026.11.23_09-25-56-+0300.xcresult`.
+
+### Marketing asset verification — 23 November 2026
+
+- The “New Ways to Market Apps” copy is a feature announcement, not a rejection.
+- Verified that the new Header (3840 × 1646) and Search Results (3840 × 2560)
+  were already attached to the correct creative placements and had asset state
+  PREPARE_FOR_SUBMISSION without state errors. No duplicate uploads were needed.
+- iPhone Duo retains its 1398 × 2034 gameplay screenshot and gameplay preview;
+  screenshot delivery, preview asset delivery and video processing are COMPLETE.
+- Corrected review notes and asset inventory to describe the current placements.
+- Existing listing version 1.0 and selected build 6 retained. No compilation,
+  binary upload or review submission performed during this verification.

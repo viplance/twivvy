@@ -1,0 +1,76 @@
+{
+  "appStoreConnectId": "6824583582",
+  "locale": "en-US",
+  "version": "1.0",
+  "updatedOn": "2026-11-23",
+  "guideline": "2.3.3",
+  "policy": "Use direct captures of active gameplay. Exclude welcome screens, standalone illustrations, icons and splash screens from screenshot sets.",
+  "sets": [
+    {
+      "id": "f16f5182-9ff6-4cc8-8665-144364749359",
+      "displayType": "APP_IPHONE_DUO",
+      "screenshots": [
+        {
+          "id": "55a4170f-df37-4ccc-b44c-f8b51e109b17",
+          "fileName": "02-gameplay-1398x2034.png",
+          "width": 1398,
+          "height": 2034,
+          "checksum": "80cc9806f3f475dfc3086dc2f9beef90",
+          "state": "COMPLETE"
+        }
+      ]
+    },
+    {
+      "id": "2d5322d3-19d1-4e35-aa75-81e1edf0761c",
+      "displayType": "APP_IPHONE_61",
+      "screenshots": [
+        {
+          "id": "139b2752-b1d5-4692-99eb-0573594a3fe4",
+          "fileName": "02-gameplay-1206x2622.png",
+          "width": 1206,
+          "height": 2622,
+          "checksum": "54568866bc417620f8bb1cdf92d5f6c2",
+          "state": "COMPLETE"
+        }
+      ]
+    },
+    {
+      "id": "15773158-72c6-4444-a282-b06cd24a8d30",
+      "displayType": "APP_IPAD_PRO_3GEN_129",
+      "screenshots": [
+        {
+          "id": "2521b5e6-89f5-4cd9-be7f-2d982d6071dc",
+          "fileName": "02-gameplay-2048x2732.png",
+          "width": 2048,
+          "height": 2732,
+          "checksum": "01e577654dd0e4b8a57ea85fa1c7571a",
+          "state": "COMPLETE"
+        }
+      ]
+    }
+  ],
+  "creativePlacements": {
+    "productPageHeader": {
+      "placementId": "ef400019-6c6e-819e-8f34-cbeb2ae20b07",
+      "imageId": "fb800019-6c6e-819e-8031-fb69751d0409",
+      "fileName": "Header-3840x1646.png",
+      "width": 3840,
+      "height": 1646,
+      "state": "PREPARE_FOR_SUBMISSION"
+    },
+    "searchResults": {
+      "placementId": "01c00019-6c6e-819e-8f33-184bfdd1b711",
+      "imageId": "c2000019-6c6e-819e-8010-bc947ffe2a95",
+      "fileName": "Search-Results-3840x2560.png",
+      "width": 3840,
+      "height": 2560,
+      "state": "PREPARE_FOR_SUBMISSION"
+    }
+  },
+  "iphoneDuoPreview": {
+    "id": "497a98c2-df9f-4f5d-9d56-872555749e1f",
+    "fileName": "03-gameplay-2-green-1-red-with-sound-886x1920.mp4",
+    "assetDeliveryState": "COMPLETE",
+    "videoDeliveryState": "COMPLETE"
+  }
+}

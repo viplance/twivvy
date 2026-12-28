@@ -2,7 +2,7 @@
 
 A standalone iOS 18+ SwiftUI / RealityKit game: small, expressive hamsters crawl
 through transparent tubes on a miniature laboratory workbench. Russian display
-name: **ХомаЛаб**. Bundle ID: `com.enotix.hamsterlab`; version 1.0.1, build 5.
+name: **ХомаЛаб**. Bundle ID: `com.enotix.hamsterlab`; version 1.0.2, build 6.
 Open `HamsterLab.xcodeproj` and choose the **HamsterLab** scheme.
 
 The interface uses a white canvas, dark slate text, teal/berry accents, sunshine
@@ -219,7 +219,15 @@ creates four local example hamsters without contacting the server.
 `--uitesting --autoplay` runs a complete real training match at animation speed
 for UI verification or video capture.
 
-App Store metadata is a draft in `AppStore/metadata.json`. HamsterLab needs its
-own app record and store screenshots. Shared signaling has no TURN relay, so
+App Store copy is maintained in `AppStore/metadata.json`. The app record is
+`6824583582`. `AppStore/screenshots.json` records the verified store screenshots.
+Use direct captures of active matches, showing the board and game controls,
+for every device screenshot set (guideline 2.3.3). Header and Search Results
+now use the gameplay-based exports in `AppStore/Creative-Gameplay/`, verified
+as attached and ready for submission on 23 November 2026. iPhone Duo has both
+a processed gameplay screenshot and preview. These are metadata assets; they
+do not require a binary version increase. Do not upload the old
+`01-welcome-*` images from local media folders or ZIP bundles. The illustrated
+menu is app content, but should not serve as a gameplay screenshot. Shared signaling has no TURN relay, so
 restrictive NAT can still prevent direct peer connections. Real-device render
 performance, sound/haptics and adverse-network behavior need device checks.
